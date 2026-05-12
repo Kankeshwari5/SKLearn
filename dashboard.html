@@ -1,0 +1,16 @@
+<h2>Task Dashboard</h2>
+
+<h3>Analytics</h3>
+<p>Total: {{ analytics.total }}</p>
+<p>Completed: {{ analytics.completed }}</p>
+<p>Pending: {{ analytics.pending }}</p>
+<p>Completion %: {{ analytics.percentage }}</p>
+
+<hr>
+
+<h3>Tasks</h3>
+<ul>
+{% for t in tasks %}
+  <li>{{ t.title }} - {{ t.status }}</li>
+{% endfor %}
+</ul>
